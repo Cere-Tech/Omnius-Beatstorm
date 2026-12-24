@@ -17,7 +17,7 @@ Omnius Beatstorm is planned as a local-first AI music platform for creators who 
 
 ## What it's for (design goals)
 
-- **Local-first creation** — generation on your own hardware (ACE-Step 1.5, MIT, as the foundation), remote rendering only when you choose it. Generation is 21+.
+- **Local-first creation** — generation on your own hardware (ACE-Step 1.5, MIT, as the foundation), remote rendering only when you choose it. Adult generation is 21+; verified SFW generated content may be any age, and publicly displayed generated content reported as not actually SFW is always removed from public display pending review, reinstated only if verified SFW.
 - **Projects, not prompts** — takes, keeper stars, scores, notes, and section repaint, so a song is a body of work, not a slot machine pull.
 - **Singers with identity** — portable singer packages, per-line assignment, harmony roles, and per-singer stems for real duets and groups.
 - **Portable bundles** — your project travels as a file you own, loadable anywhere Beatstorm runs.
@@ -37,7 +37,7 @@ Beatstorm is planned to speak the shared **Omnius Packet Protocol** — a common
 
 Planning/design phase. The public repo has no code yet; a v0.1.0
 local prototype is local-only and unreleased, and the real-GPU
-bake-off is still in progress. Generation features are 21+.
+bake-off is still in progress. Adult generation features are 21+; verified SFW generation is any age (see the report-removal rule above).
 Design and licensing notes are developed in the open.
 
 ## The Omnius family
