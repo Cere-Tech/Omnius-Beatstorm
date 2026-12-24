@@ -6,11 +6,18 @@
 
 **Summon the Storm. Then Put it in your pocket.**
 
-Omnius Beatstorm is a local-first AI music platform for creators who want to own what they make. Build songs on your own machine, keep every take, star your keepers, repaint a section instead of regenerating the whole track — and carry the whole project away in a portable bundle whenever you like. Singer identity is built in from the start, because duets and group vocals shouldn't be an afterthought. You put in the work, you get to keep your work.
+**Status: planning/design phase.** This public repository contains
+no code yet — only this README, the license, and the banner. A
+v0.1.0 local prototype exists local-only and unreleased; it is not
+in this repo and is not a public release. Design and licensing
+notes are developed in the open while the real-GPU bake-off is
+still in progress.
 
-## What it's for
+Omnius Beatstorm is planned as a local-first AI music platform for creators who want to own what they make. Build songs on your own machine, keep every take, star your keepers, repaint a section instead of regenerating the whole track — and carry the whole project away in a portable bundle whenever you like. Singer identity is built in from the start, because duets and group vocals shouldn't be an afterthought. You put in the work, you get to keep your work.
 
-- **Local-first creation** — generation on your own hardware (ACE-Step 1.5, MIT, as the foundation), remote rendering only when you choose it.
+## What it's for (design goals)
+
+- **Local-first creation** — generation on your own hardware (ACE-Step 1.5, MIT, as the foundation), remote rendering only when you choose it. Generation is 21+.
 - **Projects, not prompts** — takes, keeper stars, scores, notes, and section repaint, so a song is a body of work, not a slot machine pull.
 - **Singers with identity** — portable singer packages, per-line assignment, harmony roles, and per-singer stems for real duets and groups.
 - **Portable bundles** — your project travels as a file you own, loadable anywhere Beatstorm runs.
@@ -28,7 +35,10 @@ Beatstorm is planned to speak the shared **Omnius Packet Protocol** — a common
 
 ## Status
 
-v0.1.0 local app exists; real-GPU bake-off in progress. Design and licensing notes are developed in the open.
+Planning/design phase. The public repo has no code yet; a v0.1.0
+local prototype is local-only and unreleased, and the real-GPU
+bake-off is still in progress. Generation features are 21+.
+Design and licensing notes are developed in the open.
 
 ## The Omnius family
 
