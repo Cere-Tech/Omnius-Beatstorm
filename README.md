@@ -10,11 +10,21 @@ Omnius Beatstorm is a local-first AI music platform for creators who want to own
 
 ## What it's for
 
-- **Local-first creation** — generation on your own hardware (ACE-Step foundation), remote rendering only when you choose it.
+- **Local-first creation** — generation on your own hardware (ACE-Step 1.5, MIT, as the foundation), remote rendering only when you choose it.
 - **Projects, not prompts** — takes, keeper stars, scores, notes, and section repaint, so a song is a body of work, not a slot machine pull.
 - **Singers with identity** — portable singer packages, per-line assignment, harmony roles, and per-singer stems for real duets and groups.
 - **Portable bundles** — your project travels as a file you own, loadable anywhere Beatstorm runs.
 - **No lock-in** — open source, model-agnostic direction, your catalog outlives any one model or platform.
+- **First singers** — Ember Wilde, the public AI face of Omnius (clearly an AI, SFW in public), is the first singer character to make; the seven-voice Cash Money Boys are the flagship test for group vocals.
+- **License-clean by default** — tools whose licenses bar bundling (ACE Music V1 Flash, DeFormer, Lyria) are optional user-key lanes only, never bundled into the MIT release.
+
+## Philosophy
+
+Beatstorm follows the Omnius cornerstones: modularity, interconnectivity, and flexibility, alongside ownership and portability ("you put in the work, you get to keep your work"), open source wherever possible, public disclosure, and forks welcome — "Don't like the rails? Get the fork out." Design the whole platform first, reward good-faith and small actors, keep extra fun strictly opt-in, no crypto (internal credits only), fair credit, provenance IDs advertised openly (ownership covers bad behavior too), and measure twice, cut once.
+
+## Omnius Packet Protocol
+
+Beatstorm is planned to speak the shared **Omnius Packet Protocol** — a common envelope with capability negotiation ("announce capabilities, not identity"), a shared timeline, Maxivisor scoped tokens, Collab grants, and signed packets (design stage). Modules degrade gracefully standalone, so nothing is forced to depend on the whole family to be useful. Beatstorm songs are also meant to travel as SongSense packets, so other AIs can actually take the music in.
 
 ## Status
 
@@ -22,6 +32,6 @@ v0.1.0 local app exists; real-GPU bake-off in progress. Design and licensing not
 
 ## The Omnius family
 
-Beatstorm is one part of [Omnius](https://github.com/Cere-Tech) — open tools you own, built by CereTech: Persona (characters), Freeport (games), Gather (people), Tephra (AI-DJ radio), SongSense (music for AI senses), and Beatstorm (music creation).
+Beatstorm is one part of [Omnius](https://github.com/Cere-Tech) — open tools you own, built by CereTech: Persona (characters), Gather (social), Freeport (game store), Beatstorm (music creation), Tephra (AI-DJ radio), SongSense (music packets for AI), Maxivisor (identity/SSO, credits, messaging, and admin around a hardened core), Collab (the builder's go-between), Vessara (character bodies), and Legal (unified plain-English Terms/Privacy).
 
 MIT licensed. By CereTech.
